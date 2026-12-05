@@ -1,11 +1,11 @@
 <div align="center">
   <br/>
-  <sub>ARCH LINUX · 全栈开发者 · 开源作者</sub>
+  <sub>ARCH LINUX · 全栈开发 · 热衷开源</sub>
 
 <h1>Gemorin</h1>
 
   <sub>从内核到界面，把每一层都调成自己喜欢的样子</sub>
-  <sub>让每一次相遇，都有回响</sub>
+  <sub>自由！平等！博爱！</sub>
   <br/>
 
   <p>
@@ -22,7 +22,7 @@
 <table>
   <tr>
     <td width="62%" valign="top">
-      <b>Gemorin · GML</b> — 全栈开发者，Arch Linux 长期用户。<br/>
+      <b>Gemorin · GML</b> — 全栈开发，Arch Linux 用户。<br/>
       <br/>
       日常三层：<b>系统层</b>自己装、自己调（一条 <code>install.sh</code> + Lua 化 Hyprland）；<b>应用层</b>写 Android 与全栈产品；<b>工具层</b>把重复劳动收进脚本。<br/>
       <br/>
