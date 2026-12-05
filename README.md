@@ -24,9 +24,9 @@
     <td width="62%" valign="top">
       <b>Gemorin · GML</b> — 全栈开发，Arch Linux 用户。<br/>
       <br/>
-      日常三层：<b>系统层</b>自己装、自己调（一条 <code>install.sh</code> + Lua 化 Hyprland）；<b>应用层</b>写 Android 与全栈产品；<b>工具层</b>把重复劳动收进脚本。<br/>
+      一个年青的<b>社畜</b>喜欢折腾系统、魔改安卓APP，只会vibe coding, 技术很菜<b>呜呜呜</b>如果我也能成为Linux内核贡献者该多好<b>可是</b>我学不懂啊<br/>
       <br/>
-      <sub>💡 相信「能复现的配置才是好配置」：重装系统不该再花三天调字体、输入法和快捷键。</sub>
+      <sub>💡 希望能在 Github 交到更多朋友，一起聊天！</sub>
     </td>
     <td width="38%" valign="top">
       <code>Arch Linux</code> · <code>Hyprland</code><br/>
