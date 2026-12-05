@@ -5,7 +5,6 @@
 <h1>Gemorin</h1>
 
   <sub>从内核到界面，把每一层都调成自己喜欢的样子</sub>
-  <sub>自由！平等！博爱！</sub>
   <br/>
 
   <p>
@@ -24,7 +23,8 @@
     <td width="62%" valign="top">
       <b>Gemorin · GML</b> — 全栈开发，Arch Linux 用户。<br/>
       <br/>
-      一个年青的<b>社畜</b>喜欢折腾系统、魔改安卓APP，只会vibe coding, 技术很菜<b>呜呜呜</b>如果我也能成为Linux内核贡献者该多好<b>可是</b>我学不懂啊<br/>
+      一个青年<b>社畜</b>，喜欢折腾系统、魔改安卓APP，目前只会vibe coding, 技术很菜。如果我也能成为Linux内核贡献者该多好，可是我太笨学不会啊
+      <br/>
       <br/>
       <sub>💡 希望能在 Github 交到更多朋友，一起聊天！</sub>
     </td>
