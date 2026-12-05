@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="150" viewBox="0 0 1600 150" fill="none" role="img" aria-label="footer">
+  <defs>
+    <linearGradient id="fw" x1="0" y1="0" x2="1600" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#22d3ee"/><stop offset="0.5" stop-color="#a78bfa"/><stop offset="1" stop-color="#f0abfc"/>
+    </linearGradient>
+  </defs>
+  <path d="M0 96 C 320 40 520 146 800 96 C 1080 46 1280 146 1600 96 L1600 150 L0 150 Z" fill="url(#fw)" fill-opacity="0.5"/>
+  <path d="M0 118 C 320 62 520 168 800 118 C 1080 68 1280 168 1600 118 L1600 150 L0 150 Z" fill="url(#fw)" fill-opacity="0.28"/>
+</svg>

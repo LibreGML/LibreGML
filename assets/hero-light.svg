@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="420" viewBox="0 0 1600 420" fill="none" role="img" aria-label="GML">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1600" y2="420" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#f8fafc"/><stop offset="0.55" stop-color="#eef2ff"/><stop offset="1" stop-color="#e0e7ff"/></linearGradient>
+    <radialGradient id="g1"><stop offset="0" stop-color="#0891b2" stop-opacity="0.34"/><stop offset="1" stop-color="#0891b2" stop-opacity="0"/></radialGradient>
+    <radialGradient id="g2"><stop offset="0" stop-color="#6d28d9" stop-opacity="0.34"/><stop offset="1" stop-color="#6d28d9" stop-opacity="0"/></radialGradient>
+    <radialGradient id="g3"><stop offset="0" stop-color="#db2777" stop-opacity="0.14"/><stop offset="1" stop-color="#db2777" stop-opacity="0"/></radialGradient>
+    <linearGradient id="title" x1="100" y1="150" x2="620" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0891b2"/><stop offset="0.5" stop-color="#4f46e5"/><stop offset="1" stop-color="#c026d3"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1600" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0891b2" stop-opacity="0"/><stop offset="0.28" stop-color="#0891b2" stop-opacity="0.85"/>
+      <stop offset="0.72" stop-color="#4f46e5" stop-opacity="0.85"/><stop offset="1" stop-color="#c026d3" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" stroke="#0f172a" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+    <filter id="blur" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="70"/></filter>
+  </defs>
+
+  <rect width="1600" height="420" fill="url(#bg)"/>
+  <rect width="1600" height="420" fill="url(#grid)"/>
+  <circle cx="250" cy="80" r="280" fill="url(#g1)" filter="url(#blur)"/>
+  <circle cx="1380" cy="360" r="300" fill="url(#g2)" filter="url(#blur)"/>
+  <circle cx="900" cy="420" r="220" fill="url(#g3)" filter="url(#blur)"/>
+
+  
+  <rect x="96" y="34" width="132" height="40" rx="20" fill="none" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="162" y="59" font-family="'Segoe UI', -apple-system, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="15" fill="#475569" text-anchor="middle" letter-spacing="0.5">Arch</text>
+  <rect x="240" y="34" width="148" height="40" rx="20" fill="none" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="314" y="59" font-family="'Segoe UI', -apple-system, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="15" fill="#475569" text-anchor="middle" letter-spacing="0.5">Hyprland</text>
+  <rect x="400" y="34" width="140" height="40" rx="20" fill="none" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="470" y="59" font-family="'Segoe UI', -apple-system, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="15" fill="#475569" text-anchor="middle" letter-spacing="0.5">Neovim</text>
+
+  <text x="100" y="142" font-family="'Segoe UI', -apple-system, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="16" letter-spacing="8" fill="#0284c7" fill-opacity="0.9">HELLO, I'M</text>
+  <text x="94" y="288" font-family="'Segoe UI', -apple-system, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="134" font-weight="800" letter-spacing="-3" fill="url(#title)">GML</text>
+  <text x="102" y="336" font-family="'Segoe UI', -apple-system, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="24" fill="#0f172a" letter-spacing="1">Arch Linux · Hyprland · Neovim</text>
+  <text x="102" y="372" font-family="'Segoe UI', -apple-system, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="17" fill="#64748b" letter-spacing="0.4">Full-Stack Developer — Rust · Kotlin · Go · TypeScript</text>
+
+  <g transform="translate(1224 112) scale(0.95)" stroke="url(#title)" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" opacity="0.95">
+    <path d="M 100 6 L 10 194 L 56 194 L 100 112 L 144 194 L 190 194 Z" fill="url(#title)" fill-opacity="0.07"/>
+  </g>
+  <text x="1319" y="352" font-family="'Segoe UI', -apple-system, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="13" letter-spacing="7" fill="#475569" text-anchor="middle" fill-opacity="0.7">ARCH LINUX</text>
+  <circle cx="1230" cy="330" r="3" fill="#0891b2" fill-opacity="0.9"/><circle cx="1262" cy="330" r="3" fill="#4f46e5" fill-opacity="0.9"/><circle cx="1294" cy="330" r="3" fill="#c026d3" fill-opacity="0.9"/>
+
+  <rect x="0" y="416" width="1600" height="2" fill="url(#line)"/>
+</svg>
